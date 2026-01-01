@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dictionary & Vocabulary Game</title>
+
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <audio id="sound"></audio>
+
+  <div class="app">
+    <h1>📘 Dictionary & Word Game</h1>
+
+    <div class="mode-btns">
+      <button id="dictBtn">Dictionary</button>
+      <button id="gameBtn">Play Game</button>
+    </div>
+
+    <p id="gameInfo"></p>
+
+    <!-- DICTIONARY -->
+    <section id="dictionarySection">
+      <div class="search-box">
+        <input type="text" id="myword" placeholder="Search a word..." />
+        <button id="search-btn">Search</button>
+      </div>
+      <div id="showans" class="result"></div>
+    </section>
+
+    <!-- GAME -->
+    <section id="gameSection" class="hidden">
+      <h2>🎮 Guess the Word</h2>
+
+      <p id="hint"></p>
+
+      <div id="scrambledWord" class="scrambled"></div>
+
+      <input type="text" id="guessInput" placeholder="Type the word" />
+      <button id="guessBtn">Submit</button>
+
+      <p id="gameMessage"></p>
+      <button id="newGameBtn">Next Word</button>
+    </section>
+
+    <footer>Built by <strong>Your Name</strong></footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
